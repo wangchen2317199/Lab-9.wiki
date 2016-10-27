@@ -1,15 +1,15 @@
-Welcome to the Lab-9 wiki!
-Lab assignment:
+# Welcome to the Lab-9 wiki!
+# Lab assignment:
 * 1.Create a Private REST service that is Mashup of at least two public REST services.
 * 2.Use this private web service in your web/mobile/hybrid application.
 * 3.Try to use a different web service and create some good use case.
 * 4.Application should have good UI/UX. 
 
-Questions:
+# Questions:
 None.
 
-Brief description about your implement:
-A private REST service with Flickr and Wiki API, the private service mashup the Flickr and Wiki REST services and return a image and wiki with dog.
+# Brief description about your implement:
+A private REST service used Flickr and Wiki API, the private service mashup the Flickr and Wiki REST services and return a image and wiki with dog.
 
-Screen shot:
+# Screen shot:
 https://github.com/wangchen2317199/Lab-9/tree/master/Screenshots
