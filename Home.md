@@ -13,3 +13,7 @@ A private REST service used Flickr and Wiki API, the private service mashup the 
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-9/tree/master/Screenshots
+![cmdServer](https://github.com/wangchen2317199/Lab-9/blob/master/Screenshots/cmdServer.png)
+![Privateserverresult](https://github.com/wangchen2317199/Lab-9/blob/master/Screenshots/Privateserverresult.png)
+![Json](https://github.com/wangchen2317199/Lab-9/blob/master/Screenshots/Json.png)
+![Result](https://github.com/wangchen2317199/Lab-9/blob/master/Screenshots/Result.png)
